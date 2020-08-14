@@ -1,4 +1,4 @@
-`{EpiNow2}` was developed in a docker container based on the `rocker/geospatial` docker image.
+`{EpiNow2}` was developed in a docker container based on the `rocker/geospatial` docker image. A script version of these instructions is available [here](https://gist.github.com/seabbs/11fbab205e393849a2ff8aed6edb209f)
 
 To build the docker image run (from the `EpiNow2` directory):
 
